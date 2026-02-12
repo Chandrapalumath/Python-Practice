@@ -1,0 +1,24 @@
+A database is a place where we can store data.
+
+Normally databases are organised into tables - each table holding 
+information about onr thing, such as cars, customers, shops etc.
+
+We use SQLite bcz -
+-> Small, fast, reliable
+-> Can run in memory or as a single file
+-> Interact wit it using SQL
+-> Relational Database 
+
+CURSOR -
+-> All operations in SQLite are made by cursors, and not by the connection
+abject itself.
+-> That is so that we can have one single connection, but potentially multiple 
+cursors either reading data and at most one writing data.
+
+
+COMMIT() - 
+-> Save the result of thisquery to disk
+-> Keep a bunch of data in memory until we COMMIT
+-> we can write multiple things together, which is faster
+
+

@@ -1,0 +1,14 @@
+Their are different types of error
+-> IndexError
+-> KeyError
+-> NameError
+-> AttributeError
+-> NotImplementedError
+-> RuntimeError
+-> SyntaxError
+-> IndentationError
+-> TabError
+-> TypeError 5+'hi'
+-> ValueError
+-> ImportError
+-> DeprecationError

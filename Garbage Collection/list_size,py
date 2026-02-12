@@ -1,0 +1,10 @@
+import sys
+
+lst = []
+print(sys.getsizeof(lst))  # size in bytes
+
+for i in range(10):
+    lst.append(i)
+    print(len(lst), sys.getsizeof(lst))
+
+# new_capacity = old_capacity * 1.125 + 6
