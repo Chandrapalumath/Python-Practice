@@ -1,0 +1,13 @@
+Process is a program under execution whereas a thread is part of process.
+
+Process	                                                     Thread
+Program in execution	                                    Part of a process
+Takes more time to create & terminate	                    Takes less time to create & terminate
+Context switching is slow	                                Context switching is fast
+Heavyweight	                                                Lightweight
+Has its own memory space	                                Shares memory with other threads
+Less efficient communication	                            More efficient communication
+Blocking one process doesn’t affect others	                Blocking a user-level thread may block all
+Uses system calls	                                        Created using APIs (may not need OS call)
+Has its own PCB, stack, address space	                    Shares PCB & address space, has own TCB & stack
+Does not share data	                                        Shares data with other threads
