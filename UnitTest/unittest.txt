@@ -1,0 +1,6 @@
+self.assertEqual() -> Exact match
+self.assertAlmostEqual(,,delta=0.0001) -> mostly used in division
+
+def setUp(self): ->This method will run every time before each test case
+def setUpClass(self): -> This method will run once also before it write @classmethod
+
